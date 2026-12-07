@@ -1,0 +1,6 @@
+{
+  "name": "KegaFilms",
+  "description": "Dark cinema streaming platform featuring curated movies, multi-season series, and Agasobanuye narrator catalogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
