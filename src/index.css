@@ -46,26 +46,6 @@
   outline-offset: 2px;
 }
 
-/* Keep legacy catalog import support while removing its former-platform branding from the UI. */
-@media (min-width: 0px) {
-  .mt-8.grid.gap-6.lg\:grid-cols-2:has(> div:nth-child(2) pre) > div:first-child > h2,
-  .mt-8.grid.gap-6.lg\:grid-cols-2:has(> div:nth-child(2) pre) > div:first-child > p {
-    font-size: 0;
-  }
-
-  .mt-8.grid.gap-6.lg\:grid-cols-2:has(> div:nth-child(2) pre) > div:first-child > h2::after {
-    content: "Catalog Migration & Backup";
-    display: block;
-    font-size: 1.125rem;
-  }
-
-  .mt-8.grid.gap-6.lg\:grid-cols-2:has(> div:nth-child(2) pre) > div:first-child > p::after {
-    content: "Export your KEGAFILMS catalog as JSON or import a compatible movie, series, and interpreter catalog.";
-    display: block;
-    font-size: 0.75rem;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
